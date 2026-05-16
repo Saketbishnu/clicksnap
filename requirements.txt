@@ -13,3 +13,5 @@ segno #generate qr
 pillow # help in image dealing
 
 streamlit
+librosa
+resemblyzer
