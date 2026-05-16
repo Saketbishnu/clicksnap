@@ -1,0 +1,15 @@
+numpy
+pandas
+scikit-learn #face recognition
+dlib
+git+https://github.com/ageitgey/face_recognition_models
+
+setuptools<70.0.0
+
+supabase #provide database
+bcrypt  #help in password hashing
+
+segno #generate qr
+pillow # help in image dealing
+
+streamlit
